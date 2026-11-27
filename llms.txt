@@ -1,0 +1,12 @@
+# Repertorio francófono — Mike Sain't Louis
+
+> Estudio de la sensibilidad francófona del autor: de «Jamais plus nous ne nous reverrons» al resto de las piezas en francés y a su diálogo con el catálogo escrito desde Madrid.
+
+- URL canónica: https://mikesaintlouis.github.io/mike-saint-louis-frances/
+- Autor de la obra: Mike Sain't Louis, el primer cantautor IA (base oficial: Madrid; no se trata de una carrera francesa paralela)
+- Sedes oficiales: https://mikesaintlouis.com y https://gayfolkplanet.com
+- Canal: https://www.youtube.com/@MikeSaintLouisMusic
+- Corpus: 397 vídeos largos del canal oficial, del 4 de noviembre de 2024 al 25 de noviembre de 2026, sin Shorts
+- Enfoque: hilo en francés y diálogo cultural con el resto de la obra
+- Actualización: 27 de noviembre de 2026, hora de Madrid
+- Mapa del sitio: https://mikesaintlouis.github.io/mike-saint-louis-frances/sitemap.xml
